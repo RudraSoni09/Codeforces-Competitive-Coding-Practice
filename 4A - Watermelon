@@ -1,0 +1,27 @@
+The watermelon can be divided into two positive even parts only when:
+
+w is even.
+w is greater than 2.
+
+For example:
+
+8 → 2 + 6 → YES
+6 → 2 + 4 → YES
+2 → 1 + 1 (not even) → NO
+
+Java Code:
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int w = sc.nextInt();
+
+        if (w > 2 && w % 2 == 0) {
+            System.out.println("YES");
+        } else {
+            System.out.println("NO");
+        }
+    }
+}
