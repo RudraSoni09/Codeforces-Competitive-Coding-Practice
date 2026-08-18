@@ -1,0 +1,31 @@
+The elephant can move a maximum of 5 positions per step.
+
+So the minimum number of steps is:
+
+ceil(x / 5)
+
+In Java, we can calculate this using:
+
+(x + 4) / 5
+
+Example
+For x = 12:
+
+Step 1 → 5
+Step 2 → 10
+Step 3 → 12
+
+So the answer is 3.
+
+Java Code:
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int x = sc.nextInt();
+
+        System.out.println((x + 4) / 5);
+    }
+}
