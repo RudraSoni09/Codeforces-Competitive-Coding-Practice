@@ -1,0 +1,28 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        long k = sc.nextLong();
+        long n = sc.nextLong();
+        long w = sc.nextLong();
+
+        long totalCost = k * w * (w + 1) / 2;
+
+        if (totalCost > n)
+            System.out.println(totalCost - n);
+        else
+            System.out.println(0);
+    }
+}
+
+Simple logic
+Total cost = k * w * (w + 1) / 2
+If totalCost > n → borrow totalCost - n
+Otherwise → borrow 0
+
+For 3 17 4:
+3 × 4 × 5 / 2 = 30
+
+Borrow = 30 - 17 = 13
